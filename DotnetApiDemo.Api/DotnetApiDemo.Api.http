@@ -1,0 +1,37 @@
+@rootUrl = http://localhost:5084
+
+GET {{rootUrl}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{rootUrl}}/api/books
+Accept: application/json
+
+###
+GET {{rootUrl}}/api/books/4
+Accept: application/json
+
+###
+POST {{rootUrl}}/api/books
+Content-Type: application/json
+{
+    "Title" : "My Universe",
+    "Author" : "Ahmad Hamam",
+    "YearPublished" : 2026
+}
+
+###
+PUT {{rootUrl}}/api/books/6
+Content-Type: application/json
+{
+    "ID" : 6,
+    "Title" : "Ahmad Journey",
+    "Author" : "Ahmad Hamam",
+    "YearPublished" : 2026
+}
+
+###
+DELETE {{rootUrl}}/api/books/2
+Accept: applictaion/json
+
+
